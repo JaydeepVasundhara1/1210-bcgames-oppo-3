@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#3-4'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - Q
+    - U
+    - R
+    - U
+    - O
+    - C
+    - T
+    - C
+    - M
+    - L
+  - Size: 10
+    Row:
+    - Q
+    - O
+    - Y
+    - Y
+    - O
+    - F
+    - F
+    - Y
+    - U
+    - Z
+  - Size: 10
+    Row:
+    - E
+    - O
+    - A
+    - D
+    - N
+    - N
+    - T
+    - U
+    - Z
+    - I
+  - Size: 10
+    Row:
+    - G
+    - W
+    - V
+    - T
+    - K
+    - R
+    - A
+    - E
+    - P
+    - W
+  - Size: 10
+    Row:
+    - N
+    - Q
+    - F
+    - O
+    - N
+    - L
+    - I
+    - B
+    - N
+    - C
+  - Size: 10
+    Row:
+    - F
+    - R
+    - O
+    - M
+    - B
+    - I
+    - O
+    - W
+    - Z
+    - O
+  - Size: 10
+    Row:
+    - P
+    - K
+    - R
+    - B
+    - H
+    - R
+    - T
+    - L
+    - R
+    - C
+  - Size: 10
+    Row:
+    - O
+    - X
+    - D
+    - A
+    - E
+    - B
+    - Z
+    - M
+    - D
+    - F
+  - Size: 10
+    Row:
+    - K
+    - N
+    - N
+    - M
+    - P
+    - S
+    - I
+    - A
+    - O
+    - F
+  - Size: 10
+    Row:
+    - P
+    - D
+    - E
+    - Q
+    - I
+    - Y
+    - E
+    - Z
+    - M
+    - H
+  SearchWords:
+  - Found: 0
+    Word: OAT
+  - Found: 0
+    Word: OBESE
+  - Found: 0
+    Word: OFTEN
+  - Found: 0
+    Word: OLD
+  - Found: 0
+    Word: ONE

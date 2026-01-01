@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#4-3'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - Q
+    - K
+    - H
+    - T
+    - G
+    - L
+    - T
+    - P
+    - Q
+    - L
+  - Size: 10
+    Row:
+    - N
+    - T
+    - N
+    - R
+    - W
+    - G
+    - A
+    - H
+    - C
+    - O
+  - Size: 10
+    Row:
+    - Q
+    - N
+    - A
+    - E
+    - E
+    - R
+    - L
+    - E
+    - V
+    - U
+  - Size: 10
+    Row:
+    - T
+    - Z
+    - C
+    - B
+    - V
+    - E
+    - K
+    - B
+    - J
+    - F
+  - Size: 10
+    Row:
+    - H
+    - A
+    - A
+    - U
+    - L
+    - I
+    - T
+    - W
+    - Y
+    - B
+  - Size: 10
+    Row:
+    - S
+    - G
+    - R
+    - K
+    - G
+    - E
+    - T
+    - B
+    - C
+    - U
+  - Size: 10
+    Row:
+    - W
+    - X
+    - U
+    - T
+    - Z
+    - U
+    - M
+    - A
+    - C
+    - F
+  - Size: 10
+    Row:
+    - D
+    - Q
+    - T
+    - T
+    - D
+    - Q
+    - L
+    - F
+    - P
+    - Q
+  - Size: 10
+    Row:
+    - G
+    - X
+    - T
+    - A
+    - B
+    - L
+    - E
+    - T
+    - E
+    - E
+  - Size: 10
+    Row:
+    - O
+    - K
+    - R
+    - V
+    - V
+    - T
+    - P
+    - A
+    - M
+    - J
+  SearchWords:
+  - Found: 0
+    Word: TABLE
+  - Found: 0
+    Word: TABLET
+  - Found: 0
+    Word: TALK
+  - Found: 0
+    Word: TAPE
+  - Found: 0
+    Word: TART

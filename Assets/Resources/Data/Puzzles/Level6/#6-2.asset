@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#6-2'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - I
+    - E
+    - X
+    - B
+    - S
+    - B
+    - S
+    - U
+    - X
+    - B
+  - Size: 10
+    Row:
+    - M
+    - S
+    - B
+    - A
+    - P
+    - A
+    - U
+    - A
+    - N
+    - X
+  - Size: 10
+    Row:
+    - B
+    - F
+    - A
+    - I
+    - A
+    - F
+    - N
+    - V
+    - T
+    - L
+  - Size: 10
+    Row:
+    - N
+    - N
+    - R
+    - N
+    - W
+    - Q
+    - Y
+    - K
+    - A
+    - E
+  - Size: 10
+    Row:
+    - G
+    - A
+    - T
+    - P
+    - D
+    - E
+    - I
+    - F
+    - X
+    - A
+  - Size: 10
+    Row:
+    - U
+    - X
+    - G
+    - M
+    - Q
+    - A
+    - S
+    - G
+    - S
+    - G
+  - Size: 10
+    Row:
+    - C
+    - J
+    - Q
+    - L
+    - V
+    - O
+    - L
+    - F
+    - A
+    - Q
+  - Size: 10
+    Row:
+    - J
+    - F
+    - B
+    - G
+    - V
+    - L
+    - L
+    - Y
+    - T
+    - M
+  - Size: 10
+    Row:
+    - O
+    - S
+    - A
+    - M
+    - P
+    - L
+    - E
+    - H
+    - A
+    - K
+  - Size: 10
+    Row:
+    - Y
+    - L
+    - K
+    - J
+    - D
+    - P
+    - B
+    - Q
+    - N
+    - Z
+  SearchWords:
+  - Found: 0
+    Word: SANDAL
+  - Found: 0
+    Word: SAMPLE
+  - Found: 0
+    Word: SANK
+  - Found: 0
+    Word: SATE
+  - Found: 0
+    Word: SATAN

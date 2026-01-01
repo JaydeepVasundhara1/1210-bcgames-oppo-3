@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#6-5'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - I
+    - U
+    - Q
+    - H
+    - S
+    - R
+    - J
+    - P
+    - E
+    - S
+  - Size: 10
+    Row:
+    - P
+    - S
+    - T
+    - M
+    - K
+    - H
+    - M
+    - S
+    - L
+    - H
+  - Size: 10
+    Row:
+    - N
+    - J
+    - H
+    - H
+    - S
+    - S
+    - E
+    - K
+    - O
+    - I
+  - Size: 10
+    Row:
+    - D
+    - U
+    - H
+    - A
+    - A
+    - H
+    - W
+    - L
+    - I
+    - E
+  - Size: 10
+    Row:
+    - M
+    - N
+    - B
+    - C
+    - M
+    - U
+    - I
+    - C
+    - L
+    - L
+  - Size: 10
+    Row:
+    - P
+    - Q
+    - D
+    - J
+    - R
+    - E
+    - O
+    - F
+    - Y
+    - D
+  - Size: 10
+    Row:
+    - I
+    - K
+    - S
+    - Z
+    - R
+    - Y
+    - J
+    - W
+    - T
+    - O
+  - Size: 10
+    Row:
+    - H
+    - J
+    - S
+    - H
+    - E
+    - E
+    - T
+    - B
+    - S
+    - I
+  - Size: 10
+    Row:
+    - U
+    - M
+    - Y
+    - T
+    - S
+    - D
+    - D
+    - S
+    - T
+    - X
+  - Size: 10
+    Row:
+    - S
+    - U
+    - J
+    - V
+    - Q
+    - Z
+    - K
+    - N
+    - X
+    - V
+  SearchWords:
+  - Found: 1
+    Word: SHAME
+  - Found: 1
+    Word: SHEET
+  - Found: 1
+    Word: SHELL
+  - Found: 1
+    Word: SHIELD
+  - Found: 1
+    Word: SHIFT

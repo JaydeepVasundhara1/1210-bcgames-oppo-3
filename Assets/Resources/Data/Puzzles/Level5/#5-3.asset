@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#5-3'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - U
+    - R
+    - C
+    - B
+    - J
+    - Q
+    - F
+    - S
+    - M
+    - U
+  - Size: 10
+    Row:
+    - L
+    - Z
+    - R
+    - O
+    - Z
+    - Z
+    - A
+    - R
+    - J
+    - K
+  - Size: 10
+    Row:
+    - O
+    - I
+    - E
+    - W
+    - Y
+    - G
+    - O
+    - R
+    - M
+    - L
+  - Size: 10
+    Row:
+    - N
+    - M
+    - B
+    - A
+    - D
+    - Z
+    - H
+    - O
+    - E
+    - J
+  - Size: 10
+    Row:
+    - H
+    - R
+    - W
+    - C
+    - L
+    - L
+    - W
+    - N
+    - R
+    - N
+  - Size: 10
+    Row:
+    - G
+    - G
+    - M
+    - C
+    - I
+    - N
+    - F
+    - Q
+    - T
+    - Y
+  - Size: 10
+    Row:
+    - M
+    - W
+    - K
+    - Z
+    - E
+    - B
+    - R
+    - A
+    - O
+    - G
+  - Size: 10
+    Row:
+    - P
+    - B
+    - P
+    - E
+    - B
+    - R
+    - X
+    - A
+    - M
+    - J
+  - Size: 10
+    Row:
+    - Q
+    - E
+    - Z
+    - O
+    - N
+    - E
+    - P
+    - Y
+    - W
+    - A
+  - Size: 10
+    Row:
+    - H
+    - O
+    - A
+    - G
+    - Y
+    - P
+    - B
+    - Z
+    - I
+    - P
+  SearchWords:
+  - Found: 0
+    Word: ZEAL
+  - Found: 0
+    Word: ZONE
+  - Found: 0
+    Word: ZOO
+  - Found: 0
+    Word: ZEBRA
+  - Found: 0
+    Word: ZIP

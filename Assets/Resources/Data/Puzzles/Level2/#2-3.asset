@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#2-3'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - P
+    - F
+    - G
+    - C
+    - H
+    - E
+    - G
+    - K
+    - F
+    - H
+  - Size: 10
+    Row:
+    - I
+    - H
+    - H
+    - R
+    - T
+    - E
+    - Y
+    - W
+    - E
+    - E
+  - Size: 10
+    Row:
+    - Y
+    - I
+    - A
+    - K
+    - C
+    - E
+    - A
+    - T
+    - U
+    - L
+  - Size: 10
+    Row:
+    - H
+    - V
+    - F
+    - I
+    - D
+    - E
+    - P
+    - R
+    - R
+    - P
+  - Size: 10
+    Row:
+    - H
+    - R
+    - G
+    - H
+    - R
+    - B
+    - E
+    - T
+    - W
+    - R
+  - Size: 10
+    Row:
+    - T
+    - A
+    - J
+    - Z
+    - C
+    - C
+    - H
+    - B
+    - H
+    - V
+  - Size: 10
+    Row:
+    - T
+    - T
+    - N
+    - A
+    - H
+    - D
+    - U
+    - J
+    - U
+    - L
+  - Size: 10
+    Row:
+    - F
+    - I
+    - P
+    - D
+    - L
+    - A
+    - W
+    - T
+    - Y
+    - W
+  - Size: 10
+    Row:
+    - L
+    - J
+    - U
+    - B
+    - M
+    - O
+    - R
+    - J
+    - X
+    - E
+  - Size: 10
+    Row:
+    - D
+    - Z
+    - N
+    - K
+    - Q
+    - M
+    - I
+    - P
+    - I
+    - T
+  SearchWords:
+  - Found: 0
+    Word: HAIRCUT
+  - Found: 0
+    Word: HAND
+  - Found: 0
+    Word: HARP
+  - Found: 0
+    Word: HEAR
+  - Found: 0
+    Word: HELP

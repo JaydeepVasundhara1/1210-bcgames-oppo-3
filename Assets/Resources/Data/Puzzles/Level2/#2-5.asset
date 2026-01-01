@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#2-5'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - W
+    - T
+    - K
+    - H
+    - J
+    - A
+    - E
+    - J
+    - V
+    - P
+  - Size: 10
+    Row:
+    - U
+    - J
+    - J
+    - B
+    - K
+    - O
+    - H
+    - L
+    - O
+    - N
+  - Size: 10
+    Row:
+    - D
+    - Y
+    - A
+    - E
+    - P
+    - T
+    - B
+    - U
+    - W
+    - Y
+  - Size: 10
+    Row:
+    - J
+    - N
+    - O
+    - G
+    - C
+    - H
+    - J
+    - J
+    - K
+    - Y
+  - Size: 10
+    Row:
+    - R
+    - E
+    - O
+    - H
+    - U
+    - N
+    - G
+    - I
+    - X
+    - N
+  - Size: 10
+    Row:
+    - D
+    - R
+    - R
+    - K
+    - Q
+    - A
+    - U
+    - G
+    - U
+    - F
+  - Size: 10
+    Row:
+    - V
+    - L
+    - F
+    - S
+    - Y
+    - R
+    - R
+    - S
+    - H
+    - L
+  - Size: 10
+    Row:
+    - I
+    - Z
+    - C
+    - K
+    - E
+    - Z
+    - O
+    - A
+    - M
+    - I
+  - Size: 10
+    Row:
+    - N
+    - P
+    - R
+    - P
+    - U
+    - Y
+    - M
+    - W
+    - H
+    - M
+  - Size: 10
+    Row:
+    - H
+    - F
+    - T
+    - H
+    - U
+    - L
+    - H
+    - F
+    - D
+    - K
+  SearchWords:
+  - Found: 0
+    Word: JAGUAR
+  - Found: 0
+    Word: JERSEY
+  - Found: 0
+    Word: JIGSAW
+  - Found: 0
+    Word: JOB
+  - Found: 0
+    Word: JOY

@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#6-3'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - P
+    - C
+    - S
+    - R
+    - F
+    - O
+    - N
+    - F
+    - C
+    - C
+  - Size: 10
+    Row:
+    - Y
+    - C
+    - C
+    - X
+    - Y
+    - H
+    - B
+    - C
+    - R
+    - R
+  - Size: 10
+    Row:
+    - T
+    - T
+    - R
+    - R
+    - J
+    - B
+    - Q
+    - R
+    - A
+    - I
+  - Size: 10
+    Row:
+    - Z
+    - W
+    - K
+    - O
+    - D
+    - W
+    - B
+    - I
+    - S
+    - B
+  - Size: 10
+    Row:
+    - X
+    - W
+    - B
+    - A
+    - S
+    - A
+    - G
+    - N
+    - Y
+    - M
+  - Size: 10
+    Row:
+    - S
+    - I
+    - A
+    - D
+    - K
+    - S
+    - I
+    - G
+    - Z
+    - A
+  - Size: 10
+    Row:
+    - N
+    - X
+    - A
+    - B
+    - M
+    - M
+    - D
+    - E
+    - N
+    - A
+  - Size: 10
+    Row:
+    - Z
+    - G
+    - C
+    - R
+    - I
+    - S
+    - P
+    - H
+    - I
+    - W
+  - Size: 10
+    Row:
+    - W
+    - O
+    - A
+    - B
+    - K
+    - T
+    - F
+    - N
+    - N
+    - H
+  - Size: 10
+    Row:
+    - F
+    - X
+    - A
+    - D
+    - U
+    - C
+    - R
+    - O
+    - P
+    - Y
+  SearchWords:
+  - Found: 0
+    Word: CROSS
+  - Found: 0
+    Word: CRISP
+  - Found: 0
+    Word: CRINGE
+  - Found: 0
+    Word: CROP
+  - Found: 0
+    Word: CRIB

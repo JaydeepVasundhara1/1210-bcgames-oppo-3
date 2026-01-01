@@ -1,0 +1,226 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e5868c3686fc9043b73e457438fb031, type: 3}
+  m_Name: GameAlphabet
+  m_EditorClassIdentifier: 
+  AlphabePlain:
+  - letter: A
+    image: {fileID: 21300000, guid: d3f202bea20f1764ba8191ed27b07090, type: 3}
+  - letter: B
+    image: {fileID: 21300000, guid: 456855f0b266bbf44a161039468ea1cf, type: 3}
+  - letter: C
+    image: {fileID: 21300000, guid: 561150bf33138f84e888ee393d630fe7, type: 3}
+  - letter: D
+    image: {fileID: 21300000, guid: 6bcc9643f04b5f74e8f282d6017f6ee5, type: 3}
+  - letter: E
+    image: {fileID: 21300000, guid: 8bdb1bb36e327704ebf6ae1d5beb4db3, type: 3}
+  - letter: F
+    image: {fileID: 21300000, guid: 0be273a431f25594bada611248b855ea, type: 3}
+  - letter: G
+    image: {fileID: 21300000, guid: f5bc6e4937777da4082694890f261744, type: 3}
+  - letter: H
+    image: {fileID: 21300000, guid: 93c739712a327284abf81ec236eddb65, type: 3}
+  - letter: I
+    image: {fileID: 21300000, guid: 112dd6660bdde4f4597171ea5a043a14, type: 3}
+  - letter: J
+    image: {fileID: 21300000, guid: ce430c59f4e9d444b877d2bc88f9edcd, type: 3}
+  - letter: K
+    image: {fileID: 21300000, guid: ce2a0c094683b774696909ce93cc0d3c, type: 3}
+  - letter: L
+    image: {fileID: 21300000, guid: e46d3f05c388d8941a81062fdc7e3098, type: 3}
+  - letter: M
+    image: {fileID: 21300000, guid: ca41623ab76a51b459d71f858c6ff846, type: 3}
+  - letter: N
+    image: {fileID: 21300000, guid: 8f22f009f087ab84681601054f19618a, type: 3}
+  - letter: O
+    image: {fileID: 21300000, guid: cfdf7e7f4757ae144b5a089decf14d28, type: 3}
+  - letter: P
+    image: {fileID: 21300000, guid: 96c609a738074ba4fb3adddb5420c759, type: 3}
+  - letter: Q
+    image: {fileID: 21300000, guid: ac5da2babe4459a4f95ed39ac01737bf, type: 3}
+  - letter: R
+    image: {fileID: 21300000, guid: c4503937061dab7419e40e30a88f6612, type: 3}
+  - letter: S
+    image: {fileID: 21300000, guid: 02f0aca6500b42e428d7a66503ab6e66, type: 3}
+  - letter: T
+    image: {fileID: 21300000, guid: ee5b3584237d2744596e4652c1de347d, type: 3}
+  - letter: U
+    image: {fileID: 21300000, guid: a4e2d2a3126b6544e87cf6c339b27972, type: 3}
+  - letter: V
+    image: {fileID: 21300000, guid: 0661997fd3bee564fbb627340a649a8b, type: 3}
+  - letter: W
+    image: {fileID: 21300000, guid: 3b813e9bef7d03b49b1a0cfdd6c06eef, type: 3}
+  - letter: X
+    image: {fileID: 21300000, guid: ade2933dbc34b904c99b907bfa2970a1, type: 3}
+  - letter: Y
+    image: {fileID: 21300000, guid: a4222b27e9a7c3e4580a89c74387ba88, type: 3}
+  - letter: Z
+    image: {fileID: 21300000, guid: 58a9ac3ce3b13c942baa4720378471eb, type: 3}
+  AlphabetNormal:
+  - letter: A
+    image: {fileID: 21300000, guid: 206c1bde783645841829b3536feb4b83, type: 3}
+  - letter: B
+    image: {fileID: 21300000, guid: 1cef1edda382faf449ca16f8b6639f89, type: 3}
+  - letter: C
+    image: {fileID: 21300000, guid: 0fd38f7690946014a981918e3dd10ae5, type: 3}
+  - letter: D
+    image: {fileID: 21300000, guid: 37e8c036908458949b8d534637697fc5, type: 3}
+  - letter: E
+    image: {fileID: 21300000, guid: 06c9bcbbffe17d34b83976ceee8b92b7, type: 3}
+  - letter: F
+    image: {fileID: 21300000, guid: 8c9382e2875e00149ac500d114b9c6e0, type: 3}
+  - letter: G
+    image: {fileID: 21300000, guid: 6f0625d5b4ee8b440a1ba5a3de21e2d5, type: 3}
+  - letter: H
+    image: {fileID: 21300000, guid: 31e29fa4b3f75244e96ef99f8784d652, type: 3}
+  - letter: I
+    image: {fileID: 21300000, guid: 550b212e6ef6c974cb1bb82ed43b4889, type: 3}
+  - letter: J
+    image: {fileID: 21300000, guid: 0450b3e14e1de884eb1c647d9dc81c28, type: 3}
+  - letter: K
+    image: {fileID: 21300000, guid: b46077d5ef13f304d90c9770e5cb6ff3, type: 3}
+  - letter: L
+    image: {fileID: 21300000, guid: 2261ac2fbf7818a40b7dd8378e7e1727, type: 3}
+  - letter: M
+    image: {fileID: 21300000, guid: 6bb97f030e7045a4fbd963fbf1e35ec0, type: 3}
+  - letter: N
+    image: {fileID: 21300000, guid: 71b94f208017f754cb50dde86f58653d, type: 3}
+  - letter: O
+    image: {fileID: 21300000, guid: 78619609a603b4a47a0063e6acba5460, type: 3}
+  - letter: P
+    image: {fileID: 21300000, guid: 17e3eb538e76e514794e5dc45b66aa45, type: 3}
+  - letter: Q
+    image: {fileID: 21300000, guid: 81a337bed222889499035db5cec22532, type: 3}
+  - letter: R
+    image: {fileID: 21300000, guid: 36d4ef72e66d439419a10d8f14506ca6, type: 3}
+  - letter: S
+    image: {fileID: 21300000, guid: 845f5ac17f7d42c41a4bbd0d6cf4a946, type: 3}
+  - letter: T
+    image: {fileID: 21300000, guid: 04f11bc2e2fa46f4b8ee95eee4d69996, type: 3}
+  - letter: U
+    image: {fileID: 21300000, guid: 7a93e71c9f8d37147be2f91fa3b1833f, type: 3}
+  - letter: V
+    image: {fileID: 21300000, guid: 0f502ac525eb41e46a1e5dbcec75abb1, type: 3}
+  - letter: W
+    image: {fileID: 21300000, guid: 1871542d0ba57b74fbfc7d2f699c71e2, type: 3}
+  - letter: X
+    image: {fileID: 21300000, guid: 38800409a5940d348a40ada88a9a6e5e, type: 3}
+  - letter: Y
+    image: {fileID: 21300000, guid: c74b389c0582ed44a82c300b2c22f058, type: 3}
+  - letter: Z
+    image: {fileID: 21300000, guid: 9b39ae9cb528c9841b1dec067a6dbba7, type: 3}
+  AlphabetHighlighted:
+  - letter: A
+    image: {fileID: 21300000, guid: f4629524d7ee9904098774b4482eaf04, type: 3}
+  - letter: B
+    image: {fileID: 21300000, guid: b1bebd5b9e971774b8af8037cf7e2fe9, type: 3}
+  - letter: C
+    image: {fileID: 21300000, guid: b1185ee69a9e62d4d8c2a5316153113d, type: 3}
+  - letter: D
+    image: {fileID: 21300000, guid: 76f807ddd9ecc394e9a1cf2888a0baa5, type: 3}
+  - letter: E
+    image: {fileID: 21300000, guid: aa9e09409ac38534ebfb068f296defbf, type: 3}
+  - letter: F
+    image: {fileID: 21300000, guid: 1c807c69c04a4db46935243480d4554b, type: 3}
+  - letter: G
+    image: {fileID: 21300000, guid: 184111027cdbd634aa3598b6e6e1df51, type: 3}
+  - letter: H
+    image: {fileID: 21300000, guid: b2cc1e71f6feadb46975bc1808a19c3b, type: 3}
+  - letter: I
+    image: {fileID: 21300000, guid: 8a69c504318f6d943947f5f72a4359d8, type: 3}
+  - letter: J
+    image: {fileID: 21300000, guid: 784f1a4107c54264e9841ea27e88f638, type: 3}
+  - letter: K
+    image: {fileID: 21300000, guid: 6aae86bd37df48f4db0103f28ddaba68, type: 3}
+  - letter: L
+    image: {fileID: 21300000, guid: ccc0e27455589a649820abc19705d957, type: 3}
+  - letter: M
+    image: {fileID: 21300000, guid: 6f8056f3acfb2264f89e35cb95ec4703, type: 3}
+  - letter: N
+    image: {fileID: 21300000, guid: 0957999199b6d5245bfc9aebb62c5771, type: 3}
+  - letter: O
+    image: {fileID: 21300000, guid: e2b75c0b3214f1a48938e8dff20c7bf3, type: 3}
+  - letter: P
+    image: {fileID: 21300000, guid: 7e52f32ceea7dbe4e92178baabd8940f, type: 3}
+  - letter: Q
+    image: {fileID: 21300000, guid: f705ea6d6d9fc254f9e53d41fbce14c5, type: 3}
+  - letter: R
+    image: {fileID: 21300000, guid: 09a70f6e7132af74d858769eb161383b, type: 3}
+  - letter: S
+    image: {fileID: 21300000, guid: 785c479f85ecc364e9cb32b5c1e86d98, type: 3}
+  - letter: T
+    image: {fileID: 21300000, guid: d18301cba131c6f4aa12ea0bdf837159, type: 3}
+  - letter: U
+    image: {fileID: 21300000, guid: cabf7cf5c73d25f4f84a7ea11d99aeb8, type: 3}
+  - letter: V
+    image: {fileID: 21300000, guid: ecbafd88f944b734bad6997661402eb3, type: 3}
+  - letter: W
+    image: {fileID: 21300000, guid: 13dbcce3e20759f4b94757119803fb44, type: 3}
+  - letter: X
+    image: {fileID: 21300000, guid: 97d53ec3b1c6a194a8f21f55404ac636, type: 3}
+  - letter: Y
+    image: {fileID: 21300000, guid: 39f4a985f94563d45bb31722dd5d43ae, type: 3}
+  - letter: Z
+    image: {fileID: 21300000, guid: e5cbfc956a71105468ed896518e6766c, type: 3}
+  AlphabetWrong:
+  - letter: A
+    image: {fileID: 21300000, guid: f6d3256e669c8a7478f5b010bdabc382, type: 3}
+  - letter: B
+    image: {fileID: 21300000, guid: af485d57366365c43b7c7b755fc93fa1, type: 3}
+  - letter: C
+    image: {fileID: 21300000, guid: ff9ff2880d1905e44866981b0e627682, type: 3}
+  - letter: D
+    image: {fileID: 21300000, guid: e7a6c575b7db58443a8b6243d0d5e07e, type: 3}
+  - letter: E
+    image: {fileID: 21300000, guid: 0c8a093cc1d71a0418e70e0b1abade37, type: 3}
+  - letter: F
+    image: {fileID: 21300000, guid: 3f47ef755168ed0449751d83af8e45c9, type: 3}
+  - letter: G
+    image: {fileID: 21300000, guid: 7fe44393d29a97e4b840f189a855e8e0, type: 3}
+  - letter: H
+    image: {fileID: 21300000, guid: e998e96238b6c1b429875cba4ff242b0, type: 3}
+  - letter: I
+    image: {fileID: 21300000, guid: c11bbc0b8d5cb5c45894908fbe079e5b, type: 3}
+  - letter: J
+    image: {fileID: 21300000, guid: 174784969a132d64e817742a1a0cafd4, type: 3}
+  - letter: K
+    image: {fileID: 21300000, guid: 87a0c89c56bcb824bbd71ad7c8311a12, type: 3}
+  - letter: L
+    image: {fileID: 21300000, guid: 8980025a5aeb7c045a073b8d395b16b6, type: 3}
+  - letter: M
+    image: {fileID: 21300000, guid: 2b2d98de278c5b642a7a6a87d85c7c0d, type: 3}
+  - letter: N
+    image: {fileID: 21300000, guid: ef4e123464fa2614a855711deb96d6df, type: 3}
+  - letter: O
+    image: {fileID: 21300000, guid: 87313ded2218334438375d9f472ba326, type: 3}
+  - letter: P
+    image: {fileID: 21300000, guid: 9953c37c825a8dc468650379b2690073, type: 3}
+  - letter: Q
+    image: {fileID: 21300000, guid: 38f82543b7d55ec4694396ee665cf3a2, type: 3}
+  - letter: R
+    image: {fileID: 21300000, guid: 81cd6862081dbca43ab82234f11b22f7, type: 3}
+  - letter: S
+    image: {fileID: 21300000, guid: 9510798beb70118448af25dbbc035fa9, type: 3}
+  - letter: T
+    image: {fileID: 21300000, guid: 65aea3a607f92d34abc157254d037367, type: 3}
+  - letter: U
+    image: {fileID: 21300000, guid: ecc143c12b782d448b0d7a2c4819cebc, type: 3}
+  - letter: V
+    image: {fileID: 21300000, guid: 9fa06a4ec48bb0d4bb6313171948730c, type: 3}
+  - letter: W
+    image: {fileID: 21300000, guid: 9c3c7ab258d91944994ab2994d5ef6de, type: 3}
+  - letter: X
+    image: {fileID: 21300000, guid: c5e1a20bb733de34dae0f1aa1d95a0c5, type: 3}
+  - letter: Y
+    image: {fileID: 21300000, guid: 342b78486af7bba4dab09d9394676f6b, type: 3}
+  - letter: Z
+    image: {fileID: 21300000, guid: 869c95bb96d69a04c9c84a02bfded8c4, type: 3}

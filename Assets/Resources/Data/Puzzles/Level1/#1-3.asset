@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#1-3'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - C
+    - X
+    - F
+    - C
+    - H
+    - J
+    - D
+    - S
+    - H
+    - L
+  - Size: 10
+    Row:
+    - A
+    - A
+    - X
+    - H
+    - E
+    - X
+    - S
+    - W
+    - D
+    - C
+  - Size: 10
+    Row:
+    - T
+    - H
+    - R
+    - R
+    - K
+    - R
+    - D
+    - U
+    - P
+    - K
+  - Size: 10
+    Row:
+    - C
+    - C
+    - I
+    - E
+    - Y
+    - Q
+    - E
+    - Y
+    - X
+    - Z
+  - Size: 10
+    Row:
+    - A
+    - M
+    - A
+    - X
+    - E
+    - K
+    - X
+    - A
+    - R
+    - E
+  - Size: 10
+    Row:
+    - R
+    - B
+    - Z
+    - R
+    - G
+    - R
+    - F
+    - Z
+    - L
+    - Q
+  - Size: 10
+    Row:
+    - T
+    - S
+    - M
+    - C
+    - G
+    - U
+    - Q
+    - H
+    - K
+    - Y
+  - Size: 10
+    Row:
+    - O
+    - C
+    - S
+    - E
+    - J
+    - O
+    - O
+    - N
+    - U
+    - Z
+  - Size: 10
+    Row:
+    - N
+    - F
+    - C
+    - H
+    - E
+    - M
+    - I
+    - C
+    - A
+    - L
+  - Size: 10
+    Row:
+    - W
+    - B
+    - Y
+    - Q
+    - G
+    - P
+    - F
+    - J
+    - X
+    - W
+  SearchWords:
+  - Found: 0
+    Word: CAREER
+  - Found: 0
+    Word: CARGO
+  - Found: 0
+    Word: CARTON
+  - Found: 0
+    Word: CEREAL
+  - Found: 0
+    Word: CHEMICAL

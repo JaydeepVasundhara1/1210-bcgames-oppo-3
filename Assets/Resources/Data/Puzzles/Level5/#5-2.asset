@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#5-2'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - Y
+    - U
+    - G
+    - D
+    - F
+    - W
+    - Y
+    - F
+    - X
+    - X
+  - Size: 10
+    Row:
+    - A
+    - R
+    - J
+    - G
+    - Z
+    - Y
+    - U
+    - I
+    - E
+    - D
+  - Size: 10
+    Row:
+    - N
+    - H
+    - G
+    - H
+    - W
+    - Q
+    - E
+    - W
+    - Y
+    - N
+  - Size: 10
+    Row:
+    - K
+    - N
+    - U
+    - T
+    - U
+    - L
+    - G
+    - N
+    - V
+    - X
+  - Size: 10
+    Row:
+    - L
+    - T
+    - Y
+    - D
+    - I
+    - T
+    - Y
+    - N
+    - V
+    - S
+  - Size: 10
+    Row:
+    - A
+    - M
+    - G
+    - E
+    - D
+    - J
+    - C
+    - Y
+    - Z
+    - C
+  - Size: 10
+    Row:
+    - M
+    - U
+    - H
+    - X
+    - T
+    - Z
+    - G
+    - O
+    - U
+    - S
+  - Size: 10
+    Row:
+    - O
+    - M
+    - C
+    - K
+    - B
+    - Q
+    - R
+    - G
+    - J
+    - P
+  - Size: 10
+    Row:
+    - Y
+    - T
+    - Y
+    - E
+    - S
+    - Z
+    - T
+    - A
+    - T
+    - G
+  - Size: 10
+    Row:
+    - A
+    - H
+    - N
+    - H
+    - C
+    - D
+    - U
+    - J
+    - L
+    - U
+  SearchWords:
+  - Found: 0
+    Word: YANK
+  - Found: 0
+    Word: YET
+  - Found: 0
+    Word: YES
+  - Found: 0
+    Word: YEN
+  - Found: 0
+    Word: YOGA

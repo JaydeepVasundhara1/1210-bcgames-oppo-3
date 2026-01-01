@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#3-1'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - F
+    - L
+    - N
+    - A
+    - E
+    - H
+    - K
+    - L
+    - E
+    - R
+  - Size: 10
+    Row:
+    - S
+    - R
+    - A
+    - K
+    - B
+    - L
+    - W
+    - Z
+    - C
+    - W
+  - Size: 10
+    Row:
+    - I
+    - X
+    - Y
+    - C
+    - Y
+    - Q
+    - A
+    - F
+    - E
+    - L
+  - Size: 10
+    Row:
+    - Z
+    - G
+    - Q
+    - L
+    - K
+    - V
+    - U
+    - M
+    - X
+    - K
+  - Size: 10
+    Row:
+    - E
+    - L
+    - L
+    - H
+    - K
+    - U
+    - S
+    - P
+    - B
+    - U
+  - Size: 10
+    Row:
+    - J
+    - P
+    - A
+    - Y
+    - O
+    - L
+    - Y
+    - T
+    - H
+    - G
+  - Size: 10
+    Row:
+    - S
+    - N
+    - U
+    - D
+    - L
+    - W
+    - E
+    - Y
+    - Y
+    - X
+  - Size: 10
+    Row:
+    - P
+    - S
+    - Y
+    - O
+    - Y
+    - J
+    - N
+    - A
+    - S
+    - X
+  - Size: 10
+    Row:
+    - C
+    - N
+    - H
+    - I
+    - O
+    - S
+    - V
+    - N
+    - K
+    - M
+  - Size: 10
+    Row:
+    - R
+    - D
+    - L
+    - A
+    - N
+    - D
+    - S
+    - J
+    - P
+    - E
+  SearchWords:
+  - Found: 1
+    Word: LACK
+  - Found: 1
+    Word: LADY
+  - Found: 1
+    Word: LAMB
+  - Found: 1
+    Word: LAND
+  - Found: 1
+    Word: LEAK

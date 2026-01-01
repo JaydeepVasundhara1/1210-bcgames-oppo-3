@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#2-2'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - B
+    - E
+    - T
+    - G
+    - W
+    - R
+    - M
+    - Z
+    - V
+    - G
+  - Size: 10
+    Row:
+    - O
+    - G
+    - T
+    - M
+    - A
+    - S
+    - V
+    - W
+    - J
+    - E
+  - Size: 10
+    Row:
+    - H
+    - K
+    - A
+    - K
+    - S
+    - L
+    - D
+    - W
+    - V
+    - N
+  - Size: 10
+    Row:
+    - L
+    - G
+    - H
+    - M
+    - Y
+    - G
+    - L
+    - J
+    - J
+    - D
+  - Size: 10
+    Row:
+    - A
+    - U
+    - E
+    - L
+    - B
+    - N
+    - J
+    - E
+    - Y
+    - E
+  - Size: 10
+    Row:
+    - E
+    - P
+    - F
+    - A
+    - Z
+    - L
+    - V
+    - B
+    - R
+    - R
+  - Size: 10
+    Row:
+    - Y
+    - D
+    - B
+    - F
+    - R
+    - N
+    - E
+    - N
+    - Y
+    - Y
+  - Size: 10
+    Row:
+    - I
+    - O
+    - F
+    - L
+    - C
+    - B
+    - U
+    - S
+    - F
+    - C
+  - Size: 10
+    Row:
+    - H
+    - G
+    - A
+    - S
+    - F
+    - U
+    - O
+    - C
+    - K
+    - U
+  - Size: 10
+    Row:
+    - C
+    - W
+    - W
+    - V
+    - S
+    - J
+    - O
+    - X
+    - B
+    - P
+  SearchWords:
+  - Found: 0
+    Word: GALLERY
+  - Found: 0
+    Word: GAMBLE
+  - Found: 0
+    Word: GAS
+  - Found: 0
+    Word: GEARBOX
+  - Found: 0
+    Word: GENDER

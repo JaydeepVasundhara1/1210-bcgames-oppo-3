@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7e031f5421d0c14082947604be43fc8, type: 3}
+  m_Name: Game Level Data
+  m_EditorClassIdentifier: 
+  data:
+  - categoryName: LEVEL1
+    boardData:
+    - {fileID: 11400000, guid: 456cfa8907be3e349bfe9d9abf5a0874, type: 2}
+    - {fileID: 11400000, guid: 9d1ec5052c736794aa4e060d1165048b, type: 2}
+    - {fileID: 11400000, guid: e59f24fdff10a8a4cb45e1140be4dc1d, type: 2}
+    - {fileID: 11400000, guid: 163e69bb020eb3747beb6b890fc8544f, type: 2}
+    - {fileID: 11400000, guid: fee4df05a02a9394ebfb49f1bfdb7e00, type: 2}
+  - categoryName: LEVEL2
+    boardData:
+    - {fileID: 11400000, guid: 64cbc0a86909d4647a6b83a0e4b107a3, type: 2}
+    - {fileID: 11400000, guid: 34d4d2e0b12c03642a8ad57f709473dc, type: 2}
+    - {fileID: 11400000, guid: 136d77c90c7629c4f9fe49bf65a7b67f, type: 2}
+    - {fileID: 11400000, guid: 785fe899821563e4f9cb2a23dda765de, type: 2}
+    - {fileID: 11400000, guid: 49aafd8a53439a54dbc834b3188424a1, type: 2}
+  - categoryName: LEVEL3
+    boardData:
+    - {fileID: 11400000, guid: 751b7b386f8ec0244971db8f9cd40866, type: 2}
+    - {fileID: 11400000, guid: 31fe8af6441404441b1cf36cf7b19289, type: 2}
+    - {fileID: 11400000, guid: 7d97fcf24a32fff48aaa4542cd30f222, type: 2}
+    - {fileID: 11400000, guid: 6bbf260a158798743a38048a0a4d0185, type: 2}
+    - {fileID: 11400000, guid: 7c67fcfd61be67f47ac9f77169f434e2, type: 2}
+  - categoryName: LEVEL4
+    boardData:
+    - {fileID: 11400000, guid: a11f9d93b12fb4e49ab13110fb4c3747, type: 2}
+    - {fileID: 11400000, guid: 31a6fbb09ce48c94c92f19f466e0cafe, type: 2}
+    - {fileID: 11400000, guid: f8a688d82d30ff7498046fe8e21a6b90, type: 2}
+    - {fileID: 11400000, guid: f1ee0c811c4f23749a5c4926b7c15f44, type: 2}
+    - {fileID: 11400000, guid: 79636b59ba76801459c7eeb66a167b7a, type: 2}
+  - categoryName: LEVEL5
+    boardData:
+    - {fileID: 11400000, guid: c1178dd03baff8545b0015daa3c9b76a, type: 2}
+    - {fileID: 11400000, guid: 3bef10c3376d22b4aa20225cba187706, type: 2}
+    - {fileID: 11400000, guid: 090ee62f38630fa4a89e71f543ea7b0e, type: 2}
+    - {fileID: 11400000, guid: ee965d50f8929f7488386552af20882f, type: 2}
+    - {fileID: 11400000, guid: b1bd00974b32b7a469918f08a745eac0, type: 2}
+  - categoryName: LEVEL6
+    boardData:
+    - {fileID: 11400000, guid: effe0a8f16e43e64aa6d9171bb2724da, type: 2}
+    - {fileID: 11400000, guid: 6b0c932d49a85bb449137933bcf100cf, type: 2}
+    - {fileID: 11400000, guid: 0d94c368fff27aa409c8781d07dabcb1, type: 2}
+    - {fileID: 11400000, guid: 1ba43b9cfde69ef4a947bf8febaf74aa, type: 2}
+    - {fileID: 11400000, guid: 323752e7000971046b5d872ff8101c0e, type: 2}

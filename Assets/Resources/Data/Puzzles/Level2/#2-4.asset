@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#2-4'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - V
+    - B
+    - T
+    - D
+    - I
+    - W
+    - U
+    - L
+    - Z
+    - O
+  - Size: 10
+    Row:
+    - P
+    - I
+    - C
+    - E
+    - C
+    - M
+    - E
+    - I
+    - O
+    - L
+  - Size: 10
+    Row:
+    - W
+    - D
+    - V
+    - G
+    - J
+    - B
+    - P
+    - X
+    - I
+    - A
+  - Size: 10
+    Row:
+    - A
+    - E
+    - V
+    - I
+    - I
+    - L
+    - N
+    - O
+    - C
+    - K
+  - Size: 10
+    Row:
+    - X
+    - A
+    - L
+    - P
+    - N
+    - L
+    - I
+    - A
+    - R
+    - Y
+  - Size: 10
+    Row:
+    - Y
+    - L
+    - H
+    - S
+    - M
+    - J
+    - M
+    - O
+    - R
+    - T
+  - Size: 10
+    Row:
+    - W
+    - D
+    - O
+    - U
+    - P
+    - Q
+    - U
+    - T
+    - J
+    - F
+  - Size: 10
+    Row:
+    - A
+    - H
+    - H
+    - P
+    - O
+    - H
+    - T
+    - R
+    - B
+    - E
+  - Size: 10
+    Row:
+    - E
+    - T
+    - R
+    - I
+    - M
+    - P
+    - S
+    - P
+    - E
+    - I
+  - Size: 10
+    Row:
+    - A
+    - M
+    - M
+    - W
+    - T
+    - T
+    - I
+    - J
+    - J
+    - Z
+  SearchWords:
+  - Found: 0
+    Word: IDEAL
+  - Found: 0
+    Word: ICE
+  - Found: 0
+    Word: IMP
+  - Found: 0
+    Word: IMPORT
+  - Found: 0
+    Word: INJURE

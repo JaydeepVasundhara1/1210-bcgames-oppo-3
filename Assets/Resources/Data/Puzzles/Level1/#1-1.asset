@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#1-1'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - A
+    - I
+    - R
+    - A
+    - P
+    - R
+    - I
+    - L
+    - I
+    - G
+  - Size: 10
+    Row:
+    - P
+    - T
+    - S
+    - X
+    - Y
+    - Q
+    - T
+    - T
+    - V
+    - M
+  - Size: 10
+    Row:
+    - L
+    - H
+    - O
+    - S
+    - A
+    - P
+    - L
+    - M
+    - D
+    - H
+  - Size: 10
+    Row:
+    - J
+    - A
+    - F
+    - M
+    - A
+    - R
+    - M
+    - Q
+    - I
+    - J
+  - Size: 10
+    Row:
+    - H
+    - P
+    - J
+    - S
+    - I
+    - T
+    - A
+    - F
+    - L
+    - Y
+  - Size: 10
+    Row:
+    - J
+    - P
+    - S
+    - U
+    - D
+    - C
+    - F
+    - R
+    - Z
+    - E
+  - Size: 10
+    Row:
+    - X
+    - L
+    - P
+    - K
+    - F
+    - I
+    - O
+    - F
+    - M
+    - A
+  - Size: 10
+    Row:
+    - X
+    - E
+    - G
+    - L
+    - M
+    - F
+    - F
+    - K
+    - Z
+    - Y
+  - Size: 10
+    Row:
+    - A
+    - F
+    - E
+    - A
+    - W
+    - A
+    - R
+    - D
+    - O
+    - Y
+  - Size: 10
+    Row:
+    - I
+    - Q
+    - M
+    - U
+    - H
+    - N
+    - R
+    - K
+    - T
+    - J
+  SearchWords:
+  - Found: 0
+    Word: ATOMIC
+  - Found: 0
+    Word: APPLE
+  - Found: 0
+    Word: APRIL
+  - Found: 0
+    Word: ARMY
+  - Found: 0
+    Word: AWARD

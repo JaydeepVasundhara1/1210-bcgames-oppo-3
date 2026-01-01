@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#3-3'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - Y
+    - H
+    - O
+    - N
+    - D
+    - K
+    - N
+    - L
+    - S
+    - Q
+  - Size: 10
+    Row:
+    - W
+    - S
+    - N
+    - N
+    - R
+    - M
+    - F
+    - E
+    - A
+    - I
+  - Size: 10
+    Row:
+    - L
+    - K
+    - X
+    - A
+    - W
+    - Q
+    - D
+    - S
+    - O
+    - I
+  - Size: 10
+    Row:
+    - C
+    - U
+    - O
+    - V
+    - M
+    - Y
+    - P
+    - Y
+    - M
+    - N
+  - Size: 10
+    Row:
+    - D
+    - N
+    - T
+    - A
+    - I
+    - E
+    - L
+    - Z
+    - L
+    - D
+  - Size: 10
+    Row:
+    - J
+    - E
+    - D
+    - L
+    - O
+    - C
+    - E
+    - F
+    - X
+    - R
+  - Size: 10
+    Row:
+    - Y
+    - W
+    - C
+    - Q
+    - G
+    - B
+    - Y
+    - F
+    - K
+    - H
+  - Size: 10
+    Row:
+    - B
+    - S
+    - J
+    - N
+    - E
+    - A
+    - T
+    - I
+    - L
+    - L
+  - Size: 10
+    Row:
+    - E
+    - L
+    - Z
+    - O
+    - R
+    - X
+    - J
+    - H
+    - Q
+    - C
+  - Size: 10
+    Row:
+    - U
+    - J
+    - Y
+    - N
+    - U
+    - J
+    - C
+    - A
+    - Z
+    - A
+  SearchWords:
+  - Found: 0
+    Word: NAME
+  - Found: 0
+    Word: NAVAL
+  - Found: 0
+    Word: NEAT
+  - Found: 0
+    Word: NEON
+  - Found: 0
+    Word: NEWS

@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#3-2'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - T
+    - F
+    - M
+    - A
+    - C
+    - E
+    - J
+    - Q
+    - O
+    - I
+  - Size: 10
+    Row:
+    - O
+    - A
+    - J
+    - W
+    - T
+    - Q
+    - U
+    - O
+    - D
+    - S
+  - Size: 10
+    Row:
+    - R
+    - M
+    - T
+    - G
+    - M
+    - H
+    - M
+    - J
+    - T
+    - M
+  - Size: 10
+    Row:
+    - N
+    - W
+    - I
+    - L
+    - Y
+    - Q
+    - P
+    - A
+    - F
+    - A
+  - Size: 10
+    Row:
+    - B
+    - Q
+    - H
+    - L
+    - P
+    - R
+    - D
+    - B
+    - I
+    - L
+  - Size: 10
+    Row:
+    - L
+    - T
+    - K
+    - N
+    - K
+    - F
+    - I
+    - S
+    - A
+    - L
+  - Size: 10
+    Row:
+    - U
+    - T
+    - T
+    - Q
+    - R
+    - N
+    - X
+    - L
+    - J
+    - B
+  - Size: 10
+    Row:
+    - C
+    - G
+    - M
+    - A
+    - G
+    - N
+    - E
+    - T
+    - M
+    - C
+  - Size: 10
+    Row:
+    - B
+    - W
+    - K
+    - A
+    - A
+    - V
+    - M
+    - J
+    - T
+    - X
+  - Size: 10
+    Row:
+    - Y
+    - L
+    - P
+    - Z
+    - E
+    - E
+    - N
+    - Q
+    - D
+    - C
+  SearchWords:
+  - Found: 0
+    Word: MILK
+  - Found: 0
+    Word: MACE
+  - Found: 0
+    Word: MAGNET
+  - Found: 0
+    Word: MAIL
+  - Found: 0
+    Word: MALL

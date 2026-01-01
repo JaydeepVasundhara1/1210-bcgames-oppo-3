@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#1-5'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - M
+    - B
+    - E
+    - Q
+    - K
+    - E
+    - Q
+    - S
+    - W
+    - E
+  - Size: 10
+    Row:
+    - Z
+    - Z
+    - W
+    - L
+    - F
+    - G
+    - L
+    - H
+    - S
+    - N
+  - Size: 10
+    Row:
+    - O
+    - L
+    - G
+    - B
+    - E
+    - O
+    - S
+    - B
+    - T
+    - E
+  - Size: 10
+    Row:
+    - A
+    - E
+    - S
+    - P
+    - G
+    - G
+    - D
+    - D
+    - O
+    - F
+  - Size: 10
+    Row:
+    - I
+    - L
+    - G
+    - V
+    - X
+    - P
+    - A
+    - U
+    - P
+    - W
+  - Size: 10
+    Row:
+    - I
+    - D
+    - U
+    - G
+    - G
+    - X
+    - A
+    - N
+    - C
+    - D
+  - Size: 10
+    Row:
+    - T
+    - E
+    - X
+    - E
+    - D
+    - M
+    - A
+    - F
+    - T
+    - R
+  - Size: 10
+    Row:
+    - Q
+    - R
+    - G
+    - Q
+    - G
+    - P
+    - J
+    - C
+    - S
+    - W
+  - Size: 10
+    Row:
+    - T
+    - C
+    - E
+    - J
+    - E
+    - C
+    - T
+    - O
+    - B
+    - F
+  - Size: 10
+    Row:
+    - S
+    - J
+    - T
+    - D
+    - O
+    - V
+    - E
+    - O
+    - Y
+    - U
+  SearchWords:
+  - Found: 0
+    Word: EGG
+  - Found: 0
+    Word: ELDER
+  - Found: 0
+    Word: EJECT
+  - Found: 0
+    Word: ELBOW
+  - Found: 0
+    Word: ELEGANT

@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#2-1'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - J
+    - X
+    - X
+    - G
+    - F
+    - N
+    - T
+    - H
+    - I
+    - Q
+  - Size: 10
+    Row:
+    - G
+    - F
+    - L
+    - J
+    - X
+    - A
+    - H
+    - U
+    - A
+    - T
+  - Size: 10
+    Row:
+    - F
+    - K
+    - A
+    - W
+    - Z
+    - W
+    - I
+    - P
+    - P
+    - G
+  - Size: 10
+    Row:
+    - O
+    - D
+    - K
+    - C
+    - J
+    - D
+    - E
+    - R
+    - H
+    - K
+  - Size: 10
+    Row:
+    - P
+    - H
+    - D
+    - W
+    - I
+    - D
+    - H
+    - Q
+    - Y
+    - D
+  - Size: 10
+    Row:
+    - X
+    - F
+    - V
+    - C
+    - A
+    - A
+    - X
+    - Y
+    - Y
+    - W
+  - Size: 10
+    Row:
+    - Z
+    - E
+    - A
+    - C
+    - Z
+    - Z
+    - L
+    - C
+    - S
+    - B
+  - Size: 10
+    Row:
+    - I
+    - G
+    - G
+    - C
+    - J
+    - N
+    - U
+    - N
+    - L
+    - S
+  - Size: 10
+    Row:
+    - S
+    - G
+    - M
+    - C
+    - E
+    - I
+    - F
+    - A
+    - R
+    - M
+  - Size: 10
+    Row:
+    - N
+    - F
+    - A
+    - S
+    - T
+    - R
+    - W
+    - G
+    - W
+    - H
+  SearchWords:
+  - Found: 0
+    Word: FACE
+  - Found: 0
+    Word: FACIAL
+  - Found: 0
+    Word: FAIRY
+  - Found: 0
+    Word: FARM
+  - Found: 0
+    Word: FAST

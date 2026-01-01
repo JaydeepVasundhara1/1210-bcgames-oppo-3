@@ -1,0 +1,149 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5888825413a69014798d82935316e75c, type: 3}
+  m_Name: '#6-4'
+  m_EditorClassIdentifier: 
+  timeInSeconds: 200
+  Columns: 10
+  Rows: 10
+  Board:
+  - Size: 10
+    Row:
+    - P
+    - S
+    - D
+    - A
+    - F
+    - U
+    - W
+    - Z
+    - F
+    - F
+  - Size: 10
+    Row:
+    - N
+    - F
+    - R
+    - B
+    - U
+    - L
+    - D
+    - D
+    - L
+    - D
+  - Size: 10
+    Row:
+    - I
+    - K
+    - L
+    - C
+    - I
+    - M
+    - A
+    - N
+    - I
+    - W
+  - Size: 10
+    Row:
+    - V
+    - O
+    - D
+    - A
+    - R
+    - R
+    - X
+    - T
+    - P
+    - S
+  - Size: 10
+    Row:
+    - U
+    - E
+    - C
+    - L
+    - N
+    - W
+    - C
+    - J
+    - U
+    - F
+  - Size: 10
+    Row:
+    - O
+    - F
+    - T
+    - V
+    - N
+    - K
+    - X
+    - G
+    - T
+    - L
+  - Size: 10
+    Row:
+    - A
+    - O
+    - L
+    - I
+    - L
+    - S
+    - S
+    - E
+    - C
+    - A
+  - Size: 10
+    Row:
+    - S
+    - P
+    - C
+    - A
+    - E
+    - V
+    - L
+    - C
+    - C
+    - R
+  - Size: 10
+    Row:
+    - W
+    - B
+    - G
+    - T
+    - S
+    - I
+    - E
+    - M
+    - R
+    - E
+  - Size: 10
+    Row:
+    - F
+    - C
+    - A
+    - S
+    - N
+    - H
+    - H
+    - W
+    - A
+    - Y
+  SearchWords:
+  - Found: 0
+    Word: FLANK
+  - Found: 0
+    Word: FLASH
+  - Found: 0
+    Word: FLARE
+  - Found: 0
+    Word: FLAT
+  - Found: 0
+    Word: FLIP
